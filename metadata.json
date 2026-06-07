@@ -1,0 +1,8 @@
+{
+  "name": "Interactive Data Dashboard",
+  "description": "A dynamic frontend data dashboard allowing users to upload or paste datasets, calculate statistics, filter records, and create various customized charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
